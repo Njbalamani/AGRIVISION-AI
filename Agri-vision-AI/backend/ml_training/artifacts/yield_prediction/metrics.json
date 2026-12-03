@@ -1,0 +1,119 @@
+{
+  "task": "YIELD_PREDICTION",
+  "selected_model": "random_forest",
+  "r2": 0.955972,
+  "mae": 11.978982,
+  "rmse": 177.854861,
+  "mape_percent": 24.566991,
+  "train_rows": 18474,
+  "test_rows": 1103,
+  "train_year_max": 2018,
+  "test_year_min": 2019,
+  "residual_p10": -0.383128,
+  "residual_p90": 1.104178,
+  "residual_std": 177.85486,
+  "model_comparison": [
+    {
+      "model": "random_forest",
+      "cv_r2_mean": 0.951664,
+      "cv_r2_std": 0.037725,
+      "test_r2": 0.955972,
+      "test_mae": 11.978982,
+      "test_rmse": 177.854861
+    },
+    {
+      "model": "gradient_boosting",
+      "cv_r2_mean": 0.944329,
+      "cv_r2_std": 0.045912,
+      "test_r2": 0.939587,
+      "test_mae": 13.926092,
+      "test_rmse": 208.337047
+    },
+    {
+      "model": "extra_trees",
+      "cv_r2_mean": 0.940266,
+      "cv_r2_std": 0.042419,
+      "test_r2": 0.967626,
+      "test_mae": 10.469398,
+      "test_rmse": 152.510627
+    },
+    {
+      "model": "ridge_regression",
+      "cv_r2_mean": 0.9016,
+      "cv_r2_std": 0.02793,
+      "test_r2": 0.869661,
+      "test_mae": 23.173165,
+      "test_rmse": 306.013071
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "cv_r2_mean": 0.898029,
+      "cv_r2_std": 0.046154,
+      "test_r2": 0.984939,
+      "test_mae": 7.189465,
+      "test_rmse": 104.022315
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "crop",
+      "importance": 0.882303
+    },
+    {
+      "feature": "historical_yield",
+      "importance": 0.753442
+    },
+    {
+      "feature": "humidity",
+      "importance": 0.007247
+    },
+    {
+      "feature": "temperature",
+      "importance": 0.003767
+    },
+    {
+      "feature": "nitrogen",
+      "importance": 0.003564
+    },
+    {
+      "feature": "phosphorus",
+      "importance": 0.002761
+    },
+    {
+      "feature": "pesticide",
+      "importance": 0.002537
+    },
+    {
+      "feature": "potassium",
+      "importance": 0.000578
+    },
+    {
+      "feature": "soil_ph",
+      "importance": 0.000422
+    },
+    {
+      "feature": "season",
+      "importance": 2e-06
+    },
+    {
+      "feature": "year",
+      "importance": 0.0
+    },
+    {
+      "feature": "state",
+      "importance": -3.2e-05
+    },
+    {
+      "feature": "fertilizer",
+      "importance": -0.001219
+    },
+    {
+      "feature": "rainfall",
+      "importance": -0.001675
+    },
+    {
+      "feature": "area",
+      "importance": -0.002714
+    }
+  ]
+}

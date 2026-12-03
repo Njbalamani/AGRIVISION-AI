@@ -1,0 +1,685 @@
+{
+  "CROP_RECOMMENDATION": {
+    "name": "Crop Recommendation",
+    "version": "1.0.0",
+    "task": "CROP_RECOMMENDATION",
+    "algorithm": "extra_trees",
+    "artifact_file": "crop_recommendation/crop_recommendation_pipeline.joblib",
+    "metrics_file": "crop_recommendation/metrics.json",
+    "metrics": {
+      "task": "CROP_RECOMMENDATION",
+      "selected_model": "extra_trees",
+      "accuracy": 0.993182,
+      "balanced_accuracy": 0.993182,
+      "precision_macro": 0.993703,
+      "recall_macro": 0.993182,
+      "f1_macro": 0.993169,
+      "train_rows": 1760,
+      "test_rows": 440,
+      "classes": [
+        "Apple",
+        "Banana",
+        "Blackgram",
+        "Chickpea",
+        "Coconut",
+        "Coffee",
+        "Cotton",
+        "Grapes",
+        "Jute",
+        "Kidneybeans",
+        "Lentil",
+        "Maize",
+        "Mango",
+        "Mothbeans",
+        "Mungbean",
+        "Muskmelon",
+        "Orange",
+        "Papaya",
+        "Pigeonpeas",
+        "Pomegranate",
+        "Rice",
+        "Watermelon"
+      ],
+      "model_comparison": [
+        {
+          "model": "extra_trees",
+          "cv_f1_macro_mean": 0.99146,
+          "cv_f1_macro_std": 0.004799,
+          "test_accuracy": 0.993182,
+          "test_f1_macro": 0.993169
+        },
+        {
+          "model": "random_forest",
+          "cv_f1_macro_mean": 0.990861,
+          "cv_f1_macro_std": 0.006382,
+          "test_accuracy": 0.990909,
+          "test_f1_macro": 0.990895
+        },
+        {
+          "model": "hist_gradient_boosting",
+          "cv_f1_macro_mean": 0.988059,
+          "cv_f1_macro_std": 0.006366,
+          "test_accuracy": 0.975,
+          "test_f1_macro": 0.974912
+        },
+        {
+          "model": "svc_rbf",
+          "cv_f1_macro_mean": 0.982274,
+          "cv_f1_macro_std": 0.008089,
+          "test_accuracy": 0.990909,
+          "test_f1_macro": 0.990886
+        },
+        {
+          "model": "logistic_regression",
+          "cv_f1_macro_mean": 0.970267,
+          "cv_f1_macro_std": 0.006922,
+          "test_accuracy": 0.977273,
+          "test_f1_macro": 0.977134
+        }
+      ],
+      "classification_report": {
+        "Apple": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Banana": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Blackgram": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Chickpea": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Coconut": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Coffee": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Cotton": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Grapes": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Jute": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 20.0
+        },
+        "Kidneybeans": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Lentil": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1-score": 0.9743589743589743,
+          "support": 20.0
+        },
+        "Maize": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Mango": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Mothbeans": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 20.0
+        },
+        "Mungbean": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Muskmelon": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Orange": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Papaya": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Pigeonpeas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Pomegranate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 20.0
+        },
+        "Watermelon": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "accuracy": 0.9931818181818182,
+        "macro avg": {
+          "precision": 0.9937032664305392,
+          "recall": 0.993181818181818,
+          "f1-score": 0.9931690047222781,
+          "support": 440.0
+        },
+        "weighted avg": {
+          "precision": 0.9937032664305392,
+          "recall": 0.9931818181818182,
+          "f1-score": 0.9931690047222782,
+          "support": 440.0
+        }
+      },
+      "feature_importance": [
+        {
+          "feature": "humidity",
+          "importance": 0.243481,
+          "importance_percent": 17.23
+        },
+        {
+          "feature": "temperature",
+          "importance": 0.240717,
+          "importance_percent": 17.03
+        },
+        {
+          "feature": "K",
+          "importance": 0.237219,
+          "importance_percent": 16.78
+        },
+        {
+          "feature": "rainfall",
+          "importance": 0.229784,
+          "importance_percent": 16.26
+        },
+        {
+          "feature": "P",
+          "importance": 0.225223,
+          "importance_percent": 15.94
+        },
+        {
+          "feature": "N",
+          "importance": 0.204245,
+          "importance_percent": 14.45
+        },
+        {
+          "feature": "ph",
+          "importance": 0.032713,
+          "importance_percent": 2.31
+        }
+      ]
+    },
+    "features": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall"
+    ],
+    "classes": [
+      "Apple",
+      "Banana",
+      "Blackgram",
+      "Chickpea",
+      "Coconut",
+      "Coffee",
+      "Cotton",
+      "Grapes",
+      "Jute",
+      "Kidneybeans",
+      "Lentil",
+      "Maize",
+      "Mango",
+      "Mothbeans",
+      "Mungbean",
+      "Muskmelon",
+      "Orange",
+      "Papaya",
+      "Pigeonpeas",
+      "Pomegranate",
+      "Rice",
+      "Watermelon"
+    ],
+    "dataset": {
+      "name": "Crop Recommendation Dataset",
+      "source": "https://raw.githubusercontent.com/AbhishekKandoi/Crop-Yield-Prediction-based-on-Indian-Agriculture/main/Crop%20Recommendation%20dataset.csv",
+      "license": "See source repository; dataset is widely distributed for educational/research use.",
+      "rows": 2200,
+      "features": [
+        "N",
+        "P",
+        "K",
+        "temperature",
+        "humidity",
+        "ph",
+        "rainfall"
+      ],
+      "target": "label",
+      "notes": "The dataset is balanced across 22 crop classes. Training and test sets are stratified; preprocessing is fitted only on the training split."
+    },
+    "description": "Random Forest / scikit-learn pipeline trained on N, P, K, temperature, humidity, pH, and rainfall.",
+    "trained_at": "2026-12-03T14:33:03.510807+00:00"
+  },
+  "YIELD_PREDICTION": {
+    "name": "Crop Yield Prediction",
+    "version": "1.0.0",
+    "task": "YIELD_PREDICTION",
+    "algorithm": "random_forest",
+    "artifact_file": "yield_prediction/yield_prediction_pipeline.joblib",
+    "metrics_file": "yield_prediction/metrics.json",
+    "metrics": {
+      "task": "YIELD_PREDICTION",
+      "selected_model": "random_forest",
+      "r2": 0.955972,
+      "mae": 11.978982,
+      "rmse": 177.854861,
+      "mape_percent": 24.566991,
+      "train_rows": 18474,
+      "test_rows": 1103,
+      "train_year_max": 2018,
+      "test_year_min": 2019,
+      "residual_p10": -0.383128,
+      "residual_p90": 1.104178,
+      "residual_std": 177.85486,
+      "model_comparison": [
+        {
+          "model": "random_forest",
+          "cv_r2_mean": 0.951664,
+          "cv_r2_std": 0.037725,
+          "test_r2": 0.955972,
+          "test_mae": 11.978982,
+          "test_rmse": 177.854861
+        },
+        {
+          "model": "gradient_boosting",
+          "cv_r2_mean": 0.944329,
+          "cv_r2_std": 0.045912,
+          "test_r2": 0.939587,
+          "test_mae": 13.926092,
+          "test_rmse": 208.337047
+        },
+        {
+          "model": "extra_trees",
+          "cv_r2_mean": 0.940266,
+          "cv_r2_std": 0.042419,
+          "test_r2": 0.967626,
+          "test_mae": 10.469398,
+          "test_rmse": 152.510627
+        },
+        {
+          "model": "ridge_regression",
+          "cv_r2_mean": 0.9016,
+          "cv_r2_std": 0.02793,
+          "test_r2": 0.869661,
+          "test_mae": 23.173165,
+          "test_rmse": 306.013071
+        },
+        {
+          "model": "hist_gradient_boosting",
+          "cv_r2_mean": 0.898029,
+          "cv_r2_std": 0.046154,
+          "test_r2": 0.984939,
+          "test_mae": 7.189465,
+          "test_rmse": 104.022315
+        }
+      ],
+      "feature_importance": [
+        {
+          "feature": "crop",
+          "importance": 0.882303
+        },
+        {
+          "feature": "historical_yield",
+          "importance": 0.753442
+        },
+        {
+          "feature": "humidity",
+          "importance": 0.007247
+        },
+        {
+          "feature": "temperature",
+          "importance": 0.003767
+        },
+        {
+          "feature": "nitrogen",
+          "importance": 0.003564
+        },
+        {
+          "feature": "phosphorus",
+          "importance": 0.002761
+        },
+        {
+          "feature": "pesticide",
+          "importance": 0.002537
+        },
+        {
+          "feature": "potassium",
+          "importance": 0.000578
+        },
+        {
+          "feature": "soil_ph",
+          "importance": 0.000422
+        },
+        {
+          "feature": "season",
+          "importance": 2e-06
+        },
+        {
+          "feature": "year",
+          "importance": 0.0
+        },
+        {
+          "feature": "state",
+          "importance": -3.2e-05
+        },
+        {
+          "feature": "fertilizer",
+          "importance": -0.001219
+        },
+        {
+          "feature": "rainfall",
+          "importance": -0.001675
+        },
+        {
+          "feature": "area",
+          "importance": -0.002714
+        }
+      ]
+    },
+    "features": [
+      "crop",
+      "year",
+      "season",
+      "state",
+      "area",
+      "fertilizer",
+      "pesticide",
+      "rainfall",
+      "temperature",
+      "humidity",
+      "nitrogen",
+      "phosphorus",
+      "potassium",
+      "soil_ph",
+      "historical_yield"
+    ],
+    "dataset": {
+      "name": "Crop Yield Data with Soil and Weather",
+      "source": "https://www.kaggle.com/datasets/anshumish/crop-yield-data-with-soil-and-weather-dataset",
+      "license": "CC0: Public Domain",
+      "rows": 19577,
+      "features": [
+        "crop",
+        "year",
+        "season",
+        "state",
+        "area",
+        "fertilizer",
+        "pesticide",
+        "rainfall",
+        "temperature",
+        "humidity",
+        "nitrogen",
+        "phosphorus",
+        "potassium",
+        "soil_ph",
+        "historical_yield"
+      ],
+      "target": "yield",
+      "notes": "Historical records were merged with state soil profiles and state-year weather. The split is chronological (training through 2018; testing 2019-2020). Historical yield uses prior-year expanding means only."
+    },
+    "description": "Chronological crop-yield regression using crop, area, soil nutrients, rainfall, temperature, humidity, fertilizer, pesticide, and prior yield.",
+    "trained_at": "2026-12-03T14:36:33.931775+00:00"
+  },
+  "DISEASE_DETECTION": {
+    "name": "PlantVillage Disease Detection",
+    "version": "1.0.0",
+    "task": "DISEASE_DETECTION",
+    "algorithm": "MobileNetV2 transfer learning (TensorFlow/Keras)",
+    "artifact_file": "disease_detection/plantvillage_mobilenetv2.keras",
+    "metrics_file": "disease_detection/metrics.json",
+    "labels_file": "disease_detection/class_names.json",
+    "metrics": {
+      "task": "DISEASE_DETECTION",
+      "selected_model": "mobilenet_v2_transfer_learning",
+      "test_accuracy": 0.874516,
+      "test_loss": 0.380062,
+      "classes": [
+        "Pepper__bell___Bacterial_spot",
+        "Pepper__bell___healthy",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy",
+        "Tomato_Bacterial_spot",
+        "Tomato_Early_blight",
+        "Tomato_Late_blight",
+        "Tomato_Leaf_Mold",
+        "Tomato_Septoria_leaf_spot",
+        "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "Tomato__Target_Spot",
+        "Tomato__Tomato_YellowLeaf__Curl_Virus",
+        "Tomato__Tomato_mosaic_virus",
+        "Tomato_healthy"
+      ],
+      "image_size": 128,
+      "epochs_requested": 3,
+      "epochs_completed": 3,
+      "train_images": 16512,
+      "test_images": 2064,
+      "classification_report": {
+        "Pepper__bell___Bacterial_spot": {
+          "precision": 0.9583333333333334,
+          "recall": 0.92,
+          "f1-score": 0.9387755102040817,
+          "support": 100.0
+        },
+        "Pepper__bell___healthy": {
+          "precision": 0.9245283018867925,
+          "recall": 0.9932432432432432,
+          "f1-score": 0.9576547231270358,
+          "support": 148.0
+        },
+        "Potato___Early_blight": {
+          "precision": 1.0,
+          "recall": 0.91,
+          "f1-score": 0.9528795811518325,
+          "support": 100.0
+        },
+        "Potato___Late_blight": {
+          "precision": 0.7698412698412699,
+          "recall": 0.97,
+          "f1-score": 0.8584070796460177,
+          "support": 100.0
+        },
+        "Potato___healthy": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 15.0
+        },
+        "Tomato_Bacterial_spot": {
+          "precision": 0.8127490039840638,
+          "recall": 0.9577464788732394,
+          "f1-score": 0.8793103448275862,
+          "support": 213.0
+        },
+        "Tomato_Early_blight": {
+          "precision": 0.8913043478260869,
+          "recall": 0.41,
+          "f1-score": 0.5616438356164384,
+          "support": 100.0
+        },
+        "Tomato_Late_blight": {
+          "precision": 0.9386503067484663,
+          "recall": 0.8010471204188482,
+          "f1-score": 0.864406779661017,
+          "support": 191.0
+        },
+        "Tomato_Leaf_Mold": {
+          "precision": 0.925,
+          "recall": 0.7789473684210526,
+          "f1-score": 0.8457142857142858,
+          "support": 95.0
+        },
+        "Tomato_Septoria_leaf_spot": {
+          "precision": 0.7751196172248804,
+          "recall": 0.9152542372881356,
+          "f1-score": 0.8393782383419689,
+          "support": 177.0
+        },
+        "Tomato_Spider_mites_Two_spotted_spider_mite": {
+          "precision": 0.8165680473372781,
+          "recall": 0.8214285714285714,
+          "f1-score": 0.8189910979228486,
+          "support": 168.0
+        },
+        "Tomato__Target_Spot": {
+          "precision": 0.7116564417177914,
+          "recall": 0.8285714285714286,
+          "f1-score": 0.7656765676567657,
+          "support": 140.0
+        },
+        "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+          "precision": 0.9966666666666667,
+          "recall": 0.9314641744548287,
+          "f1-score": 0.9629629629629629,
+          "support": 321.0
+        },
+        "Tomato__Tomato_mosaic_virus": {
+          "precision": 1.0,
+          "recall": 0.5945945945945946,
+          "f1-score": 0.7457627118644068,
+          "support": 37.0
+        },
+        "Tomato_healthy": {
+          "precision": 0.8908045977011494,
+          "recall": 0.9748427672955975,
+          "f1-score": 0.9309309309309309,
+          "support": 159.0
+        },
+        "accuracy": 0.874515503875969,
+        "macro avg": {
+          "precision": 0.8896370178400742,
+          "recall": 0.8493648878615249,
+          "f1-score": 0.8570551988641009,
+          "support": 2064.0
+        },
+        "weighted avg": {
+          "precision": 0.8845107884173048,
+          "recall": 0.874515503875969,
+          "f1-score": 0.8709877309925639,
+          "support": 2064.0
+        }
+      },
+      "dataset_split_notes": "Uses the dataset's existing train/validation/test folders; no images are shared across splits in this distribution."
+    },
+    "features": [
+      "leaf_image"
+    ],
+    "classes": [
+      "Pepper__bell___Bacterial_spot",
+      "Pepper__bell___healthy",
+      "Potato___Early_blight",
+      "Potato___Late_blight",
+      "Potato___healthy",
+      "Tomato_Bacterial_spot",
+      "Tomato_Early_blight",
+      "Tomato_Late_blight",
+      "Tomato_Leaf_Mold",
+      "Tomato_Septoria_leaf_spot",
+      "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "Tomato__Target_Spot",
+      "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "Tomato__Tomato_mosaic_virus",
+      "Tomato_healthy"
+    ],
+    "metadata": {
+      "image_size": 128,
+      "class_names": [
+        "Pepper__bell___Bacterial_spot",
+        "Pepper__bell___healthy",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy",
+        "Tomato_Bacterial_spot",
+        "Tomato_Early_blight",
+        "Tomato_Late_blight",
+        "Tomato_Leaf_Mold",
+        "Tomato_Septoria_leaf_spot",
+        "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "Tomato__Target_Spot",
+        "Tomato__Tomato_YellowLeaf__Curl_Virus",
+        "Tomato__Tomato_mosaic_virus",
+        "Tomato_healthy"
+      ]
+    },
+    "dataset": {
+      "name": "PlantVillage (15-class Kaggle mirror)",
+      "source": "https://www.kaggle.com/api/v1/datasets/download/moazeldsokyx/plantvillage",
+      "license": "Original PlantVillage: CC BY-SA 3.0. Kaggle mirror used here declares CC0; verify before redistribution.",
+      "rows": 18576,
+      "features": [
+        "leaf_image"
+      ],
+      "target": "disease_class",
+      "notes": "This is a benchmark model trained on lab-style leaf images. It is decision support, not a field-validated diagnosis."
+    },
+    "description": "MobileNetV2 image classifier for 15 pepper, potato, and tomato classes. Not field-validated.",
+    "trained_at": "2026-12-03T14:45:22.868256+00:00"
+  }
+}
